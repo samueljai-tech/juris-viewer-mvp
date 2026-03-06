@@ -1,0 +1,24 @@
+[
+  {
+    "tribunal": "TJMA",
+    "processo_id": "0000001-00.2026.8.10.0001",
+    "data_pub": "05/03/2026",
+    "relator": "DESEMBARGADOR DEMO TJMA",
+    "orgao": "1a Camara Civel",
+    "classe": "APELACAO CIVEL",
+    "sistema": "PJe2G",
+    "texto_ementa": "Ementa: Registro demonstrativo do viewer multi-tribunais usando inteiro teor em Base64.",
+    "inteiro_teor_html_base64": "PCFkb2N0eXBlIGh0bWw+PGh0bWwgbGFuZz0icHQtQlIiPjxoZWFkPjxtZXRhIGNoYXJzZXQ9InV0Zi04Ij48dGl0bGU+RGVtbyBUSk1BPC90aXRsZT48L2hlYWQ+PGJvZHk+PGgxPkludGVpcm8gdGVvciBkZW1vIFRKTUE8L2gxPjxwPlJlZ2lzdHJvIGRlIGV4ZW1wbG8gcGFyYSB2YWxpZGFjYW8gZG8gdmlld2VyLjwvcD48L2JvZHk+PC9odG1sPg=="
+  },
+  {
+    "tribunal": "TJSP",
+    "numero_processo": "0000002-00.2026.8.26.0001",
+    "data_julgamento": "04/03/2026",
+    "relator": "DESEMBARGADOR DEMO TJSP",
+    "orgao_julgador": "2a Camara de Direito Privado",
+    "classe_processual": "AGRAVO DE INSTRUMENTO",
+    "fonte": "TJSP API",
+    "ementa": "Ementa: Segundo registro de exemplo, usando link_pdf em data URI para testar compatibilidade.",
+    "link_pdf": "data:text/html;base64,PCFkb2N0eXBlIGh0bWw+PGh0bWwgbGFuZz0icHQtQlIiPjxoZWFkPjxtZXRhIGNoYXJzZXQ9InV0Zi04Ij48dGl0bGU+RGVtbyBUSlNQPC90aXRsZT48L2hlYWQ+PGJvZHk+PGgxPkludGVpcm8gdGVvciBkZW1vIFRKU1A8L2gxPjxwPlNlZ3VuZG8gZXhlbXBsbyBwYXJhIE1WUCBtdWx0aS10cmlidW5haXMuPC9wPjwvYm9keT48L2h0bWw+"
+  }
+]

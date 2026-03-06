@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MVP Viewer Multi-Tribunais</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>MVP Viewer Multi-Tribunais</h1>
+    <p class="headline">
+      Visualizador local para inspecionar registros de jurisprudência com HTML em Base64, `data:` URL e metadados de diferentes tribunais.
+    </p>
+    <div class="controls">
+      <input id="dataUrlInput" type="text" value="./demo_records.json" />
+      <button id="loadUrlBtn" type="button">Carregar URL</button>
+      <label class="file-btn">
+        Carregar arquivo
+        <input id="fileInput" type="file" accept=".json,.jsonl,.txt" />
+      </label>
+    </div>
+    <div class="subcontrols">
+      <input id="filterInput" type="search" placeholder="Filtrar por tribunal, processo, relator, órgão, classe, ementa..." />
+      <span id="statusText">Aguardando carga...</span>
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside class="sidebar">
+      <div class="sidebar-title">
+        <strong>Registros</strong>
+        <span id="countText">0</span>
+      </div>
+      <ul id="recordList"></ul>
+    </aside>
+
+    <section class="content">
+      <div class="meta" id="metaPanel"></div>
+
+      <div class="tabs">
+        <button class="tab active" data-tab="render">Webview</button>
+        <button class="tab" data-tab="ementa">Ementa</button>
+        <button class="tab" data-tab="html">HTML decodificado</button>
+        <button class="tab" data-tab="base64">Base64</button>
+        <button class="tab" data-tab="raw">JSON bruto</button>
+      </div>
+
+      <div class="viewer" id="viewerRender">
+        <iframe id="htmlFrame" title="Pré-visualização do HTML do inteiro teor"></iframe>
+      </div>
+
+      <div class="viewer hidden" id="viewerEmenta">
+        <div id="ementaText" class="ementa-text"></div>
+      </div>
+
+      <div class="viewer hidden" id="viewerHtml">
+        <textarea id="htmlText" readonly></textarea>
+      </div>
+
+      <div class="viewer hidden" id="viewerBase64">
+        <textarea id="base64Text" readonly></textarea>
+      </div>
+
+      <div class="viewer hidden" id="viewerRaw">
+        <textarea id="rawText" readonly></textarea>
+      </div>
+    </section>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>
